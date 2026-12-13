@@ -1,25 +1,18 @@
-/* =====================================================
-   VECTOR FUEL — foaie de stil comună pentru toate paginile
-   Doar CSS3 nativ: variabile, Flexbox, Grid, media queries
-   ===================================================== */
-
-/* ---------- 1. VARIABILE (culorile și dimensiunile site-ului) ---------- */
 :root {
-  --blue-light: #B9DDF2;   /* albastru deschis: bara de navigare */
-  --blue: #5BA7D6;         /* albastru principal: butoane secundare, linii */
-  --navy: #17466B;         /* albastru închis: titluri, subsol, butoane */
-  --bg: #F4F9FC;           /* fundalul paginii */
+  --blue-light: #B9DDF2;
+  --blue: #5BA7D6;
+  --navy: #17466B;
+  --bg: #F4F9FC;
   --white: #FFFFFF;
-  --text: #333B42;         /* text principal */
-  --text-light: #737D85;   /* text secundar */
-  --accent: #F3C94F;       /* accent galben (folosit puțin) */
-  --border: #D3E4EF;       /* culoarea chenarelor subțiri */
-  --container: 1140px;     /* lățimea maximă a conținutului */
+  --text: #333B42;
+  --text-light: #737D85;
+  --accent: #F3C94F;
+  --border: #D3E4EF;
+  --container: 1140px;
 }
 
-/* ---------- 2. RESETARE ȘI STILURI DE BAZĂ ---------- */
 * {
-  box-sizing: border-box;  /* padding-ul nu mărește lățimea elementelor */
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
@@ -37,7 +30,7 @@ body {
 }
 
 img {
-  max-width: 100%;         /* imaginile nu depășesc containerul */
+  max-width: 100%;
   display: block;
 }
 
@@ -62,7 +55,6 @@ p + p {
   margin-top: 12px;
 }
 
-/* Container central: centrează conținutul */
 .container {
   width: 100%;
   max-width: var(--container);
@@ -70,9 +62,6 @@ p + p {
   padding: 0 20px;
 }
 
-/* ---------- 3. ANTETUL (HEADER) ---------- */
-
-/* 3.1 Bara de sus (informații) */
 .topbar {
   background-color: var(--white);
   border-bottom: 1px solid var(--border);
@@ -81,7 +70,7 @@ p + p {
 }
 
 .topbar-inner {
-  display: flex;                    /* Flexbox: 3 zone pe un rând */
+  display: flex;
   justify-content: space-between;
   align-items: center;
   padding-top: 8px;
@@ -113,10 +102,9 @@ p + p {
   color: var(--navy);
 }
 
-/* 3.2 Bara principală de navigare */
 .navbar {
   background-color: var(--blue-light);
-  border-bottom: 4px solid var(--accent);   /* linia galbenă subțire */
+  border-bottom: 4px solid var(--accent);
 }
 
 .navbar-inner {
@@ -128,7 +116,6 @@ p + p {
   gap: 20px;
 }
 
-/* Logo: text + simbol geometric (săgeată) făcut cu clip-path */
 .logo {
   display: flex;
   align-items: center;
@@ -140,7 +127,6 @@ p + p {
   width: 30px;
   height: 30px;
   background-color: var(--navy);
-  /* poligon în formă de săgeată îndreptată spre dreapta */
   clip-path: polygon(0 0, 55% 0, 100% 50%, 55% 100%, 0 100%, 45% 50%);
 }
 
@@ -158,7 +144,6 @@ p + p {
   margin-left: 4px;
 }
 
-/* Linkurile de navigare */
 .main-nav ul {
   display: flex;
   align-items: center;
@@ -179,13 +164,11 @@ p + p {
   background-color: var(--white);
 }
 
-/* Pagina curentă este evidențiată */
 .main-nav a.active {
   background-color: var(--navy);
   color: var(--white);
 }
 
-/* Butonul „Prețurile carburanților” din navigare */
 .main-nav a.nav-button {
   background-color: var(--white);
   border: 2px solid var(--navy);
@@ -198,7 +181,6 @@ p + p {
   color: var(--white);
 }
 
-/* ---------- 4. BUTOANE ---------- */
 .btn {
   display: inline-block;
   padding: 12px 24px;
@@ -220,7 +202,6 @@ p + p {
   color: var(--white);
 }
 
-/* Buton cu contur (secundar) */
 .btn-outline {
   background-color: transparent;
   color: var(--white);
@@ -245,12 +226,10 @@ p + p {
   color: var(--navy);
 }
 
-/* Spațiu suplimentar deasupra unui buton (în loc de stil inline) */
 .btn-spaced {
   margin-top: 16px;
 }
 
-/* ---------- 5. SECȚIUNI GENERALE ---------- */
 .section {
   padding: 56px 0;
 }
@@ -270,7 +249,6 @@ p + p {
   max-width: 720px;
 }
 
-/* Linie decorativă sub titlurile de secțiune */
 .section-title::after {
   content: "";
   display: block;
@@ -280,7 +258,6 @@ p + p {
   margin-top: 8px;
 }
 
-/* Grile reutilizabile (CSS Grid) */
 .grid-2 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -300,7 +277,6 @@ p + p {
   gap: 20px;
 }
 
-/* Carduri simple: chenar subțire, umbră discretă */
 .card {
   background-color: var(--white);
   border: 1px solid var(--border);
@@ -325,7 +301,7 @@ p + p {
 .card img {
   width: 100%;
   height: 190px;
-  object-fit: cover;       /* imaginea umple spațiul fără deformare */
+  object-fit: cover;
   background-color: var(--blue-light);
 }
 
@@ -336,7 +312,6 @@ p + p {
   font-size: 0.9rem;
 }
 
-/* Imagine în coloană (secțiuni cu text + poză) */
 .photo {
   width: 100%;
   height: 340px;
@@ -345,7 +320,6 @@ p + p {
   background-color: var(--blue-light);
 }
 
-/* Blocuri de avantaje cu iconițe */
 .advantage {
   background-color: var(--white);
   border: 1px solid var(--border);
@@ -364,7 +338,6 @@ p + p {
   color: var(--text-light);
 }
 
-/* Iconița: cerc albastru cu un simbol text în interior */
 .icon {
   display: inline-block;
   width: 52px;
@@ -377,20 +350,18 @@ p + p {
   font-weight: bold;
 }
 
-/* ---------- 6. SECȚIUNEA HERO (pagina principală) ---------- */
 .hero {
   position: relative;
   min-height: 480px;
   display: flex;
   align-items: center;
   color: var(--white);
-  background-color: var(--navy);   /* culoare de rezervă dacă lipsește poza */
+  background-color: var(--navy);
   background-image: url("../images/hero-statie.jpg");
   background-size: cover;
   background-position: center;
 }
 
-/* Strat întunecat peste poză, pentru ca textul să fie lizibil */
 .hero::before {
   content: "";
   position: absolute;
@@ -402,7 +373,7 @@ p + p {
 }
 
 .hero .container {
-  position: relative;   /* ca textul să fie deasupra stratului întunecat */
+  position: relative;
 }
 
 .hero h1 {
@@ -424,7 +395,6 @@ p + p {
   gap: 12px;
 }
 
-/* Antet simplu pentru paginile interioare */
 .page-banner {
   background-color: var(--navy);
   color: var(--white);
@@ -443,8 +413,6 @@ p + p {
   color: var(--blue-light);
 }
 
-/* ---------- 7. PANOUL DE PREȚURI ---------- */
-/* Un rând de preț: eticheta carburantului + afișajul cu cifre */
 .price-row {
   display: flex;
   border: 1px solid var(--navy);
@@ -483,7 +451,6 @@ p + p {
   line-height: 1.1;
 }
 
-/* Afișajul cu cifre, ca la o stație reală */
 .price-value {
   min-width: 190px;
   display: flex;
@@ -509,7 +476,6 @@ p + p {
   margin-top: 4px;
 }
 
-/* Variantă mică (pagina principală) */
 .price-row.small .price-number {
   font-size: 2.2rem;
 }
@@ -522,7 +488,6 @@ p + p {
   min-width: 150px;
 }
 
-/* Zona mare de sus a paginii de prețuri (inspirată de structura BEMOL) */
 .prices-hero {
   position: relative;
   background-color: var(--navy);
@@ -539,7 +504,7 @@ p + p {
   right: 0;
   bottom: 0;
   left: 0;
-  background-color: rgba(244, 249, 252, 0.88);   /* strat deschis peste poză */
+  background-color: rgba(244, 249, 252, 0.88);
 }
 
 .prices-hero-inner {
@@ -596,7 +561,6 @@ p + p {
   font-weight: bold;
 }
 
-/* Notă informativă (disclaimer) */
 .notice {
   background-color: #FFF8E1;
   border: 1px solid var(--accent);
@@ -606,7 +570,6 @@ p + p {
   margin-top: 20px;
 }
 
-/* Tabel simplu comparativ */
 .data-table {
   width: 100%;
   border-collapse: collapse;
@@ -629,10 +592,9 @@ p + p {
 }
 
 .data-table tr:nth-child(even) td {
-  background-color: var(--bg);   /* rânduri alternante */
+  background-color: var(--bg);
 }
 
-/* ---------- 8. SERVICII, VALORI, LOCAȚII ---------- */
 .value {
   background-color: var(--white);
   border: 1px solid var(--border);
@@ -660,7 +622,6 @@ p + p {
   color: var(--text-light);
 }
 
-/* Secțiunea de îndemn (CTA) */
 .cta {
   background-color: var(--blue);
   text-align: center;
@@ -673,7 +634,6 @@ p + p {
   margin-bottom: 18px;
 }
 
-/* ---------- 9. FORMULARUL DE CONTACT ---------- */
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.4fr;
@@ -730,14 +690,12 @@ p + p {
   resize: vertical;
 }
 
-/* Câmpul activ (focus) este clar vizibil */
 .form-group input:focus,
 .form-group textarea:focus {
   outline: 2px solid var(--blue);
   border-color: var(--blue);
 }
 
-/* ---------- 10. SUBSOLUL (FOOTER) ---------- */
 .site-footer {
   background-color: var(--navy);
   color: var(--blue-light);
@@ -791,9 +749,6 @@ p + p {
   font-size: 0.82rem;
 }
 
-/* ---------- 11. DESIGN RESPONSIV (media queries) ---------- */
-
-/* Tabletă (până la 992px) */
 @media (max-width: 992px) {
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
@@ -804,7 +759,7 @@ p + p {
   }
 
   .prices-hero-inner {
-    grid-template-columns: 1fr;       /* panoul de prețuri trece deasupra textului */
+    grid-template-columns: 1fr;
   }
 
   .footer-grid {
@@ -821,11 +776,10 @@ p + p {
   }
 }
 
-/* Tabletă mică (până la 768px) */
 @media (max-width: 768px) {
   .grid-2,
   .contact-grid {
-    grid-template-columns: 1fr;       /* coloanele devin verticale */
+    grid-template-columns: 1fr;
   }
 
   .hero {
@@ -841,7 +795,6 @@ p + p {
     height: 240px;
   }
 
-  /* Navigarea devine verticală (fără JavaScript) */
   .main-nav {
     width: 100%;
   }
@@ -868,7 +821,6 @@ p + p {
   }
 }
 
-/* Telefon (până la 480px) */
 @media (max-width: 480px) {
   .grid-3,
   .grid-4,

@@ -1,10 +1,13 @@
 {
-  "dependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "tailwindcss": "^4.3.5"
-  },
+  "name": "vector-fuel-tailwind",
+  "version": "1.0.0",
+  "private": true,
   "scripts": {
     "build": "npx @tailwindcss/cli -i ./src/input.css -o ./css/output.css --minify",
     "watch": "npx @tailwindcss/cli -i ./src/input.css -o ./css/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4",
+    "tailwindcss": "^4"
   }
 }

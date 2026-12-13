@@ -1,18 +1,13 @@
-/* Fișierul de intrare Tailwind CSS (v4).
-   Tailwind citește clasele din fișierele HTML și generează css/output.css */
 @import "tailwindcss";
 
-/* Culorile brandului VECTOR FUEL.
-   Fiecare variabilă --color-vf-xxx creează automat clase:
-   bg-vf-xxx, text-vf-xxx, border-vf-xxx etc. */
 @theme {
-  --color-vf-light: #B9DDF2;  /* albastru deschis */
-  --color-vf-brand: #5BA7D6;  /* albastru principal */
-  --color-vf-navy: #17466B;   /* albastru închis */
-  --color-vf-bg: #F4F9FC;     /* fundal pagină */
-  --color-vf-text: #333B42;   /* text principal */
-  --color-vf-muted: #737D85;  /* text secundar */
-  --color-vf-gold: #F3C94F;   /* accent galben */
-  --color-vf-line: #D3E4EF;   /* chenare subțiri */
+  --color-vf-light: #B9DDF2;
+  --color-vf-brand: #5BA7D6;
+  --color-vf-navy: #17466B;
+  --color-vf-bg: #F4F9FC;
+  --color-vf-text: #333B42;
+  --color-vf-muted: #737D85;
+  --color-vf-gold: #F3C94F;
+  --color-vf-line: #D3E4EF;
   --font-sans: Arial, Helvetica, sans-serif;
 }
