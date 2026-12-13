@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prețurile de referință ANRE pentru benzina 95 și motorina standard în Republica Moldova.">
+  <title>VECTOR FUEL — Prețurile carburanților</title>
+  <!-- CSS generat de Tailwind CLI (vezi README.md) -->
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body class="bg-vf-bg font-sans text-base leading-relaxed text-vf-text">
+
+  <!-- ===== ANTET (identic pe toate paginile) ===== -->
+  <header>
+    <!-- Bara de sus -->
+    <div class="border-b border-vf-line bg-white text-xs text-vf-muted">
+      <div class="mx-auto w-full max-w-[1140px] px-5 flex flex-wrap items-center justify-center gap-3 py-2 md:justify-between">
+        <ul class="flex gap-3.5">
+          <li><a class="hover:text-vf-navy" href="#">Facebook</a></li>
+          <li><a class="hover:text-vf-navy" href="#">Instagram</a></li>
+          <li><a class="hover:text-vf-navy" href="#">YouTube</a></li>
+        </ul>
+        <p>Serviciul clienți non-stop: <strong class="text-vf-navy">0 800 12 345</strong></p>
+        <ul class="flex gap-3.5">
+          <li><a class="font-bold text-vf-navy" href="#">RO</a></li>
+          <li><a class="hover:text-vf-navy" href="#">RU</a></li>
+          <li><a class="hover:text-vf-navy" href="#">EN</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Bara principală de navigare -->
+    <div class="border-b-4 border-vf-gold bg-vf-light">
+      <div class="mx-auto w-full max-w-[1140px] px-5 flex flex-col items-start gap-3 py-2.5 lg:flex-row lg:items-center lg:justify-between">
+        <a class="flex items-center gap-2.5" href="index.html" aria-label="VECTOR FUEL — pagina principală">
+            <span class="h-[30px] w-[30px] bg-vf-navy [clip-path:polygon(0_0,55%_0,100%_50%,55%_100%,0_100%,45%_50%)]"></span>
+            <span class="text-2xl font-bold tracking-wide text-vf-navy">VECTOR<span class="ml-1 bg-vf-navy text-white px-1.5">FUEL</span></span>
+          </a>
+        <nav class="w-full lg:w-auto" aria-label="Navigare principală">
+          <ul class="flex flex-col gap-0.5 lg:flex-row lg:items-center lg:gap-1">
+            <li><a href="index.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Acasă</a></li>
+            <li><a href="servicii.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Servicii</a></li>
+            <li><a href="despre-noi.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Despre noi</a></li>
+            <li><a href="despre-noi.html#contact" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Contact</a></li>
+            <li><a href="preturi.html" class="block border-2 border-vf-navy px-3.5 py-2 text-center text-sm font-bold transition-colors lg:ml-1.5 bg-vf-navy text-white" aria-current="page">Prețurile carburanților</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PREȚURILE CARBURANȚILOR ===== -->
+    <section class="relative bg-vf-navy py-12">
+      <img class="absolute inset-0 h-full w-full object-cover" src="images/preturi-fundal.jpg" alt="">
+      <div class="absolute inset-0 bg-vf-bg/90"></div>
+      <div class="mx-auto w-full max-w-[1140px] px-5 relative grid items-start gap-10 lg:grid-cols-[460px_1fr]">
+
+        <div class="border border-vf-navy bg-vf-light p-3.5 shadow-md">
+          <div class="mb-2.5 bg-vf-navy py-4 text-center text-white">
+            <span class="mr-2 inline-block h-[30px] w-[30px] bg-vf-gold align-middle [clip-path:polygon(0_0,55%_0,100%_50%,55%_100%,0_100%,45%_50%)]"></span>
+            <strong class="align-middle text-2xl tracking-wide">VECTOR FUEL</strong>
+          </div>
+
+          <!--
+            ================= ACTUALIZAREA PREȚURILOR (manual) =================
+            Când ANRE publică valori noi (https://anre.md/?id=289), modificați:
+              1. cele două valori din <span class="font-mono ..."> de mai jos;
+              2. data din paragraful „Valabile pentru perioada ...";
+              3. aceleași valori în secțiunea „Prețuri de referință" din index.html.
+            Valorile curente: Benzină 95 = 28,20 MDL/litru
+                              Motorină standard = 29,61 MDL/litru
+            Perioada: 12–14 decembrie 2026 (publicat de ANRE la 11 decembrie 2026)
+            ====================================================================
+          -->
+          <div class="mb-2.5 flex flex-col border border-vf-navy bg-white sm:flex-row">
+            <div class="flex flex-1 items-center gap-4 bg-vf-brand px-4 py-3.5 text-vf-navy">
+              <img class="h-16 w-16 border-2 border-white bg-vf-light object-cover" src="images/pompa-benzina.jpg" alt="Pistol de alimentare cu benzină 95">
+              <div><small class="block text-xs italic">Standard</small><strong class="text-2xl uppercase leading-tight">Benzină 95</strong></div>
+            </div>
+            <div class="flex flex-col items-center justify-center bg-[#0F2A40] px-4 py-2.5 text-white sm:min-w-[190px]">
+              <span class="font-mono text-5xl font-bold leading-none tracking-widest">28,20</span>
+              <span class="mt-1 text-xs text-vf-light">MDL/litru</span>
+            </div>
+          </div>
+          <div class="mb-2.5 flex flex-col border border-vf-navy bg-white sm:flex-row">
+            <div class="flex flex-1 items-center gap-4 bg-vf-brand px-4 py-3.5 text-vf-navy">
+              <img class="h-16 w-16 border-2 border-white bg-vf-light object-cover" src="images/pompa-motorina.jpg" alt="Pistol de alimentare cu motorină">
+              <div><small class="block text-xs italic">Standard</small><strong class="text-2xl uppercase leading-tight">Motorină</strong></div>
+            </div>
+            <div class="flex flex-col items-center justify-center bg-[#0F2A40] px-4 py-2.5 text-white sm:min-w-[190px]">
+              <span class="font-mono text-5xl font-bold leading-none tracking-widest">29,61</span>
+              <span class="mt-1 text-xs text-vf-light">MDL/litru</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="mb-3.5 text-4xl font-bold leading-tight text-vf-navy md:text-5xl">Prețurile carburanților</h1>
+          <p>Informații privind prețurile de referință ale principalelor tipuri de carburanți din Republica Moldova.</p>
+          <p class="mt-4 inline-block bg-vf-navy px-3.5 py-2 font-bold text-white">Valabile pentru perioada 12–14 decembrie 2026.</p>
+          <div class="mt-5 border border-l-[5px] border-vf-gold bg-[#FFF8E1] px-4 py-3.5 text-sm">
+            Prețurile prezentate reprezintă plafoanele maxime de referință stabilite de ANRE pentru carburanții standard. Nu reprezintă prețuri verificate la o stație Vector Fuel.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== INFORMAȚII SUPLIMENTARE ===== -->
+    <section class="bg-white py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5">
+        <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">Benzină standard și motorină standard</h2>
+        <p class="mt-4 mb-7 max-w-[720px] text-vf-muted">O scurtă explicație a diferenței dintre cele două tipuri de carburant.</p>
+        <div class="grid gap-8 md:grid-cols-2">
+          <article class="border border-l-[5px] border-vf-line border-l-vf-brand bg-white p-6">
+            <h3 class="mb-2 text-xl font-bold text-vf-navy">Benzina standard (95)</h3>
+            <p>Benzina este folosită de motoarele cu aprindere prin scânteie. Cifra 95 indică cifra octanică, adică rezistența carburantului la aprinderea necontrolată în motor.</p>
+          </article>
+          <article class="border border-l-[5px] border-vf-line border-l-vf-brand bg-white p-6">
+            <h3 class="mb-2 text-xl font-bold text-vf-navy">Motorina standard</h3>
+            <p>Motorina este folosită de motoarele diesel, la care aprinderea are loc prin compresie. Este potrivită doar pentru mașinile cu motor diesel.</p>
+          </article>
+        </div>
+
+        <table class="mt-5 w-full border-collapse bg-white">
+          <thead>
+            <tr>
+              <th class="border border-vf-line bg-vf-navy p-2.5 text-left text-sm text-white sm:text-base">Carburant</th>
+              <th class="border border-vf-line bg-vf-navy p-2.5 text-left text-sm text-white sm:text-base">Tip de motor</th>
+              <th class="border border-vf-line bg-vf-navy p-2.5 text-left text-sm text-white sm:text-base">Preț maxim ANRE</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">Benzină 95</td>
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">Benzină</td>
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">28,20 MDL/l</td>
+            </tr>
+            <tr class="bg-vf-bg">
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">Motorină standard</td>
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">Diesel</td>
+              <td class="border border-vf-line p-2.5 text-sm sm:text-base">29,61 MDL/l</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5">
+        <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">Ce reprezintă prețurile ANRE</h2>
+        <p class="mt-4 mb-3">Agenția Națională pentru Reglementare în Energetică (ANRE) publică periodic plafoanele maxime de referință pentru carburanții standard. Acestea reprezintă valoarea maximă la care poate fi vândut un litru de carburant, iar prețurile reale de la stații pot fi mai mici.</p>
+        <p class="mb-3">Pentru informații oficiale și actualizate, consultați site-ul ANRE:
+          <a class="font-bold text-vf-navy underline hover:text-vf-brand" href="https://anre.md/?id=289" target="_blank" rel="noopener">anre.md — prețurile de referință la carburanți</a>.
+        </p>
+        <p class="mb-3">Sursa valorilor afișate: ANRE, plafoane maxime pentru perioada 12–14 decembrie 2026, publicate la 11 decembrie 2026.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SUBSOL (identic pe toate paginile) ===== -->
+  <footer class="bg-vf-navy pt-11 text-sm text-vf-light">
+    <div class="mx-auto w-full max-w-[1140px] px-5 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr]">
+      <div>
+        <div class="mb-3">
+          <a class="flex items-center gap-2.5" href="index.html" aria-label="VECTOR FUEL — pagina principală">
+            <span class="h-[30px] w-[30px] bg-vf-gold [clip-path:polygon(0_0,55%_0,100%_50%,55%_100%,0_100%,45%_50%)]"></span>
+            <span class="text-2xl font-bold tracking-wide text-white">VECTOR<span class="ml-1 bg-vf-navy text-white px-1.5">FUEL</span></span>
+          </a>
+        </div>
+        <p>Rețea de stații de alimentare din Republica Moldova: carburanți, magazin și servicii auto de bază.</p>
+      </div>
+      <div>
+        <h4 class="mb-3 font-bold text-white">Navigare</h4>
+        <ul class="space-y-1.5">
+          <li><a class="hover:text-white hover:underline" href="index.html">Acasă</a></li>
+          <li><a class="hover:text-white hover:underline" href="preturi.html">Prețurile carburanților</a></li>
+          <li><a class="hover:text-white hover:underline" href="servicii.html">Servicii</a></li>
+          <li><a class="hover:text-white hover:underline" href="despre-noi.html">Despre noi</a></li>
+          <li><a class="hover:text-white hover:underline" href="despre-noi.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-3 font-bold text-white">Contact</h4>
+        <ul class="space-y-1.5">
+          <li>Email: <a class="hover:text-white hover:underline" href="mailto:contact@vectorfuel.example">contact@vectorfuel.example</a></li>
+          <li>Telefon: 0 800 12 345</li>
+          <li>Program: non-stop</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mx-auto w-full max-w-[1140px] px-5 mt-8 border-t border-vf-brand py-4 text-center text-xs">
+      <p>&copy; 2026 VECTOR FUEL. Toate drepturile rezervate.</p>
+      <p>VECTOR FUEL este o companie fictivă, creată pentru un proiect academic.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

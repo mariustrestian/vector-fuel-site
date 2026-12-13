@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VECTOR FUEL — rețea fictivă de stații de alimentare din Republica Moldova.">
+  <title>VECTOR FUEL — Acasă</title>
+  <!-- CSS generat de Tailwind CLI (vezi README.md) -->
+  <link rel="stylesheet" href="css/output.css">
+</head>
+<body class="bg-vf-bg font-sans text-base leading-relaxed text-vf-text">
+
+  <!-- ===== ANTET (identic pe toate paginile) ===== -->
+  <header>
+    <!-- Bara de sus -->
+    <div class="border-b border-vf-line bg-white text-xs text-vf-muted">
+      <div class="mx-auto w-full max-w-[1140px] px-5 flex flex-wrap items-center justify-center gap-3 py-2 md:justify-between">
+        <ul class="flex gap-3.5">
+          <li><a class="hover:text-vf-navy" href="#">Facebook</a></li>
+          <li><a class="hover:text-vf-navy" href="#">Instagram</a></li>
+          <li><a class="hover:text-vf-navy" href="#">YouTube</a></li>
+        </ul>
+        <p>Serviciul clienți non-stop: <strong class="text-vf-navy">0 800 12 345</strong></p>
+        <ul class="flex gap-3.5">
+          <li><a class="font-bold text-vf-navy" href="#">RO</a></li>
+          <li><a class="hover:text-vf-navy" href="#">RU</a></li>
+          <li><a class="hover:text-vf-navy" href="#">EN</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Bara principală de navigare -->
+    <div class="border-b-4 border-vf-gold bg-vf-light">
+      <div class="mx-auto w-full max-w-[1140px] px-5 flex flex-col items-start gap-3 py-2.5 lg:flex-row lg:items-center lg:justify-between">
+        <a class="flex items-center gap-2.5" href="index.html" aria-label="VECTOR FUEL — pagina principală">
+            <span class="h-[30px] w-[30px] bg-vf-navy [clip-path:polygon(0_0,55%_0,100%_50%,55%_100%,0_100%,45%_50%)]"></span>
+            <span class="text-2xl font-bold tracking-wide text-vf-navy">VECTOR<span class="ml-1 bg-vf-navy text-white px-1.5">FUEL</span></span>
+          </a>
+        <nav class="w-full lg:w-auto" aria-label="Navigare principală">
+          <ul class="flex flex-col gap-0.5 lg:flex-row lg:items-center lg:gap-1">
+            <li><a href="index.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-vf-navy text-white" aria-current="page">Acasă</a></li>
+            <li><a href="servicii.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Servicii</a></li>
+            <li><a href="despre-noi.html" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Despre noi</a></li>
+            <li><a href="despre-noi.html#contact" class="block px-3.5 py-2 text-center text-sm font-bold transition-colors lg:text-left bg-white text-vf-navy lg:bg-transparent lg:hover:bg-white">Contact</a></li>
+            <li><a href="preturi.html" class="block border-2 border-vf-navy px-3.5 py-2 text-center text-sm font-bold transition-colors lg:ml-1.5 bg-white text-vf-navy hover:bg-vf-navy hover:text-white">Prețurile carburanților</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="relative flex min-h-[400px] items-center bg-vf-navy text-white md:min-h-[480px]">
+      <img class="absolute inset-0 h-full w-full object-cover" src="images/hero-statie.jpg" alt="">
+      <div class="absolute inset-0 bg-vf-navy/65"></div>
+      <div class="mx-auto w-full max-w-[1140px] px-5 relative">
+        <h1 class="mb-3.5 max-w-[700px] text-3xl font-bold leading-tight text-white md:text-[2.6rem]">VECTOR FUEL — Energia drumurilor tale.</h1>
+        <p class="mb-6 max-w-[600px] text-lg">Alimentare sigură, servicii de calitate și confort la fiecare oprire.</p>
+        <div class="flex flex-col gap-3 sm:flex-row">
+          <a class="inline-block border-2 border-vf-gold bg-vf-gold px-6 py-3 font-bold text-vf-navy transition-colors hover:border-white hover:bg-white text-center" href="preturi.html">Prețurile carburanților</a>
+          <a class="inline-block border-2 border-white px-6 py-3 font-bold text-white transition-colors hover:bg-white hover:text-vf-navy text-center" href="servicii.html">Descoperă serviciile</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BINE AI VENIT ===== -->
+    <section class="bg-white py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5 grid items-center gap-8 md:grid-cols-2">
+        <img class="h-60 w-full border border-vf-line bg-vf-light object-cover md:h-[340px]" src="images/statie-exterior.jpg" alt="Stație de alimentare VECTOR FUEL, vedere exterioară">
+        <div>
+          <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">Bine ai venit la VECTOR FUEL</h2>
+          <p class="mt-4 mb-3">VECTOR FUEL este o rețea de stații de alimentare din Republica Moldova, creată pentru a face fiecare drum mai simplu și mai sigur. Oferim carburanți standard, un magazin de proximitate, cafea și gustări, precum și servicii auto de bază.</p>
+          <p class="mb-3">Ne dorim ca șoferii să găsească la noi informații clare, servicii accesibile și un personal atent, indiferent de ora la care ajung în stație.</p>
+          <a class="inline-block border-2 border-vf-navy bg-vf-navy px-6 py-3 font-bold text-white transition-colors hover:border-vf-brand hover:bg-vf-brand mt-4" href="despre-noi.html">Află mai multe despre noi</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AVANTAJE ===== -->
+    <section class="py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5">
+        <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">De ce VECTOR FUEL</h2>
+        <p class="mt-4 mb-7 max-w-[720px] text-vf-muted">Patru motive pentru care șoferii revin la stațiile noastre.</p>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="border border-t-4 border-vf-line border-t-vf-brand bg-white px-4 py-6 text-center">
+            <span class="inline-block h-[52px] w-[52px] rounded-full bg-vf-light text-2xl font-bold leading-[52px] text-vf-navy">&#10003;</span>
+            <h3 class="mb-1.5 mt-3 text-base font-bold text-vf-navy">Carburanți de calitate</h3>
+            <p class="text-sm text-vf-muted">Carburanți standard care respectă normele în vigoare.</p>
+          </article>
+          <article class="border border-t-4 border-vf-line border-t-vf-brand bg-white px-4 py-6 text-center">
+            <span class="inline-block h-[52px] w-[52px] rounded-full bg-vf-light text-2xl font-bold leading-[52px] text-vf-navy">%</span>
+            <h3 class="mb-1.5 mt-3 text-base font-bold text-vf-navy">Servicii accesibile</h3>
+            <p class="text-sm text-vf-muted">Servicii utile la prețuri corecte, pentru toți clienții.</p>
+          </article>
+          <article class="border border-t-4 border-vf-line border-t-vf-brand bg-white px-4 py-6 text-center">
+            <span class="inline-block h-[52px] w-[52px] rounded-full bg-vf-light text-2xl font-bold leading-[52px] text-vf-navy">&#9733;</span>
+            <h3 class="mb-1.5 mt-3 text-base font-bold text-vf-navy">Stații moderne</h3>
+            <p class="text-sm text-vf-muted">Spații curate, bine luminate și ușor de accesat.</p>
+          </article>
+          <article class="border border-t-4 border-vf-line border-t-vf-brand bg-white px-4 py-6 text-center">
+            <span class="inline-block h-[52px] w-[52px] rounded-full bg-vf-light text-2xl font-bold leading-[52px] text-vf-navy">&#9829;</span>
+            <h3 class="mb-1.5 mt-3 text-base font-bold text-vf-navy">Grijă față de clienți</h3>
+            <p class="text-sm text-vf-muted">Personal amabil și asistență disponibilă non-stop.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICII PREZENTATE ===== -->
+    <section class="bg-white py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5">
+        <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">Servicii prezentate</h2>
+        <p class="mt-4 mb-7 max-w-[720px] text-vf-muted">Tot ce ai nevoie pentru drum, într-un singur loc.</p>
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <article class="overflow-hidden border border-vf-line bg-white shadow-sm">
+            <img class="h-48 w-full bg-vf-light object-cover" src="images/magazin.jpg" alt="Magazin de proximitate într-o stație de alimentare">
+            <div class="p-4">
+              <h3 class="mb-2 text-lg font-bold text-vf-navy">Magazin de proximitate</h3>
+              <p class="text-[0.95rem]">Băuturi, produse de uz zilnic și alimente de bază, disponibile oricând.</p>
+              <a class="mt-2.5 inline-block text-sm font-bold text-vf-navy hover:text-vf-brand" href="servicii.html">Vezi serviciile &rarr;</a>
+            </div>
+          </article>
+          <article class="overflow-hidden border border-vf-line bg-white shadow-sm">
+            <img class="h-48 w-full bg-vf-light object-cover" src="images/cafea.jpg" alt="Cafea și gustări">
+            <div class="p-4">
+              <h3 class="mb-2 text-lg font-bold text-vf-navy">Cafea și gustări</h3>
+              <p class="text-[0.95rem]">O cafea caldă și o gustare rapidă pentru o pauză plăcută.</p>
+              <a class="mt-2.5 inline-block text-sm font-bold text-vf-navy hover:text-vf-brand" href="servicii.html">Vezi serviciile &rarr;</a>
+            </div>
+          </article>
+          <article class="overflow-hidden border border-vf-line bg-white shadow-sm">
+            <img class="h-48 w-full bg-vf-light object-cover" src="images/spalatorie.jpg" alt="Spălătorie auto">
+            <div class="p-4">
+              <h3 class="mb-2 text-lg font-bold text-vf-navy">Spălătorie auto</h3>
+              <p class="text-[0.95rem]">Spălare rapidă pentru o mașină curată înainte sau după drum.</p>
+              <a class="mt-2.5 inline-block text-sm font-bold text-vf-navy hover:text-vf-brand" href="servicii.html">Vezi serviciile &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PREVIZUALIZARE PREȚURI ===== -->
+    <section class="py-14">
+      <div class="mx-auto w-full max-w-[1140px] px-5 grid items-center gap-8 md:grid-cols-2">
+        <div>
+          <h2 class="mb-2 text-3xl font-bold leading-tight text-vf-navy after:mt-2 after:block after:h-[3px] after:w-[60px] after:bg-vf-brand">Prețuri de referință</h2>
+          <p class="mt-4 mb-3">Valorile de mai jos sunt plafoanele maxime de referință stabilite de ANRE, valabile pentru perioada 12–14 decembrie 2026. Nu reprezintă prețuri verificate la o stație Vector Fuel.</p>
+          <a class="inline-block border-2 border-vf-navy bg-vf-navy px-6 py-3 font-bold text-white transition-colors hover:border-vf-brand hover:bg-vf-brand mt-4" href="preturi.html">Toate detaliile</a>
+        </div>
+        <div>
+          <!-- Aceleași valori ca pe pagina preturi.html. La actualizare, modificați ambele pagini. -->
+          <div class="mb-2.5 flex flex-col border border-vf-navy bg-white sm:flex-row">
+            <div class="flex flex-1 items-center gap-4 bg-vf-brand px-4 py-3.5 text-vf-navy">
+              <div><small class="block text-xs italic">Standard</small><strong class="text-lg uppercase leading-tight">Benzină 95</strong></div>
+            </div>
+            <div class="flex flex-col items-center justify-center bg-[#0F2A40] px-4 py-2.5 text-white sm:min-w-[150px]">
+              <span class="font-mono text-4xl font-bold leading-none tracking-widest">28,20</span>
+              <span class="mt-1 text-xs text-vf-light">MDL/litru</span>
+            </div>
+          </div>
+          <div class="mb-2.5 flex flex-col border border-vf-navy bg-white sm:flex-row">
+            <div class="flex flex-1 items-center gap-4 bg-vf-brand px-4 py-3.5 text-vf-navy">
+              <div><small class="block text-xs italic">Standard</small><strong class="text-lg uppercase leading-tight">Motorină</strong></div>
+            </div>
+            <div class="flex flex-col items-center justify-center bg-[#0F2A40] px-4 py-2.5 text-white sm:min-w-[150px]">
+              <span class="font-mono text-4xl font-bold leading-none tracking-widest">29,61</span>
+              <span class="mt-1 text-xs text-vf-light">MDL/litru</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SUBSOL (identic pe toate paginile) ===== -->
+  <footer class="bg-vf-navy pt-11 text-sm text-vf-light">
+    <div class="mx-auto w-full max-w-[1140px] px-5 grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr]">
+      <div>
+        <div class="mb-3">
+          <a class="flex items-center gap-2.5" href="index.html" aria-label="VECTOR FUEL — pagina principală">
+            <span class="h-[30px] w-[30px] bg-vf-gold [clip-path:polygon(0_0,55%_0,100%_50%,55%_100%,0_100%,45%_50%)]"></span>
+            <span class="text-2xl font-bold tracking-wide text-white">VECTOR<span class="ml-1 bg-vf-navy text-white px-1.5">FUEL</span></span>
+          </a>
+        </div>
+        <p>Rețea de stații de alimentare din Republica Moldova: carburanți, magazin și servicii auto de bază.</p>
+      </div>
+      <div>
+        <h4 class="mb-3 font-bold text-white">Navigare</h4>
+        <ul class="space-y-1.5">
+          <li><a class="hover:text-white hover:underline" href="index.html">Acasă</a></li>
+          <li><a class="hover:text-white hover:underline" href="preturi.html">Prețurile carburanților</a></li>
+          <li><a class="hover:text-white hover:underline" href="servicii.html">Servicii</a></li>
+          <li><a class="hover:text-white hover:underline" href="despre-noi.html">Despre noi</a></li>
+          <li><a class="hover:text-white hover:underline" href="despre-noi.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-3 font-bold text-white">Contact</h4>
+        <ul class="space-y-1.5">
+          <li>Email: <a class="hover:text-white hover:underline" href="mailto:contact@vectorfuel.example">contact@vectorfuel.example</a></li>
+          <li>Telefon: 0 800 12 345</li>
+          <li>Program: non-stop</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mx-auto w-full max-w-[1140px] px-5 mt-8 border-t border-vf-brand py-4 text-center text-xs">
+      <p>&copy; 2026 VECTOR FUEL. Toate drepturile rezervate.</p>
+      <p>VECTOR FUEL este o companie fictivă, creată pentru un proiect academic.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
