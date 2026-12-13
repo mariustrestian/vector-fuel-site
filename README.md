@@ -28,3 +28,7 @@ Culorile brandului sunt definite în `tailwind/src/input.css` (blocul `@theme`).
 ## Sursa prețurilor
 Plafoane maxime de referință ANRE, 12–14 decembrie 2026: https://anre.md/?id=289
 VECTOR FUEL este o companie fictivă; locațiile și datele de contact sunt demonstrative.
+
+## Site-ul pe Vercel:
+CSS nativ: https://vector-fuel-site-native-css.vercel.app/
+Tailwind: https://vector-fuel-site-tailwind.vercel.app/
